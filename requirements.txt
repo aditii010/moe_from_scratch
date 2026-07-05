@@ -1,0 +1,5 @@
+torch>=2.1
+numpy
+matplotlib
+pytest
+triton>=2.1  # only needed for kernels/triton_moe_kernel.py and tests/test_triton_kernel.py — requires a CUDA GPU
