@@ -55,3 +55,8 @@ received tokens.
 The model, losses and unit tests pass on CPU. The Triton kernel has a correctness test against plain PyTorch
 (`tests/test_triton_kernel.py`) that needs a CUDA GPU and has not been run yet, so the fused path is not wired into
 training.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
