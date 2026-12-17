@@ -52,6 +52,6 @@ received tokens.
 
 ## Status
 
-The model, losses and tests run on CPU and GPU. The Triton kernel has a correctness test against plain PyTorch
+The model, losses and unit tests pass on CPU. The Triton kernel has a correctness test against plain PyTorch
 (`tests/test_triton_kernel.py`) that needs a CUDA GPU and has not been run yet, so the fused path is not wired into
 training.
