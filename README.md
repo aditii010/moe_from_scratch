@@ -5,6 +5,8 @@ grouped dispatch, the Switch Transformer load-balancing loss, the ST-MoE router 
 kernel that runs every expert's matmul in one launch. A dense model with the same backbone trains through the same
 loop, so any difference in the logs comes from the MoE layer.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-moe-dark.svg"><img alt="Dense GPT 14.2M parameters; MoE 88.5M total and 24.8M active per token" src="assets/card-moe-light.svg" width="100%"></picture>
+
 <p align="center"><img src="expert_routing.png" width="560" alt="Top-1 expert load per block, with dropped-token counts"></p>
 <p align="center"><sub>Top-1 tokens per expert in each block of a trained model, with tokens dropped at capacity.</sub></p>
 
