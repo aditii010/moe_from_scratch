@@ -61,4 +61,4 @@ training.
 
 ---
 
-More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
+More of my AI and GPU systems work: [github.com/aditii010](https://github.com/aditii010)
